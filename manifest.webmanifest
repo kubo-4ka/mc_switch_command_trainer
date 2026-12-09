@@ -3,6 +3,7 @@
   "short_name": "MCコマンド練習帳",
   "description": "Minecraft Bedrock / Nintendo Switch向け。コマンドを見て、組み立てて、英語で聴く学習用Webアプリ。",
   "lang": "ja",
+  "id": "/mc_switch_command_trainer/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
